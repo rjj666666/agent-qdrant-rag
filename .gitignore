@@ -1,0 +1,20 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+conda_env/
+# 模型（可选：如果你给客户打包交付，就删掉这一行，带上models）
+# models/
+# 向量数据、日志
+data/qdrant_data/
+logs/
+*.log
+# 环境文件
+.env
+# 临时文件
+*.tmp
+*.zip
+.DS_Store
